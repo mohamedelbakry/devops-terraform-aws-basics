@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and edit. terraform.tfvars is git-ignored.
+aws_region     = "eu-central-1"
+project_name   = "notes-api"
+environment    = "dev"
+bucket_name    = "notes-api-dev-data-change-me-1234"
+lambda_memory_mb  = 128
+log_retention_days = 14
